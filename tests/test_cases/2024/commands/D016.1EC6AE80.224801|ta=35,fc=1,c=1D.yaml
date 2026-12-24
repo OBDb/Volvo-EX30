@@ -1,0 +1,5 @@
+command_id: D016.1EC6AE80.224801|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    VOLVO_HVBAT_ST_CHG: 69.702
+  response: 1EC6AE80056248018823

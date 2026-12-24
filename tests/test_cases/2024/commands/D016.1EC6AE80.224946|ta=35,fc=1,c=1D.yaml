@@ -1,0 +1,5 @@
+command_id: D016.1EC6AE80.224946|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    VOLVO_12V_BAT_ST_CHG: 1.31072
+  response: 1EC6AE800762494600146FA2
